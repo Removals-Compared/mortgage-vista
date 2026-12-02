@@ -6,7 +6,7 @@ import { siteConfig } from "@/config/site";
 export const metadata = {
   title: "About Us | UK Mortgage Brokers",
   description:
-    "Independent, FCA-regulated UK mortgage advisers. Meet the team and learn how we work.",
+    "Independent UK mortgage advisers. Meet the team and learn how we work.",
 };
 
 const values = [
@@ -204,7 +204,7 @@ export default function AboutPage() {
 
           <div className="mt-10 grid gap-4 sm:grid-cols-3">
             {[
-              { label: "FCA authorised", note: "Appointed Representative of TMG Direct Ltd" },
+              { label: "Regulated advice", note: "Appointed Representative of TMG Direct Ltd" },
               { label: "FOS scheme", note: "Financial Ombudsman cover" },
               { label: "ICO registered", note: "Data protection" },
             ].map((b) => (
