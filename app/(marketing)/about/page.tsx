@@ -155,8 +155,9 @@ export default function AboutPage() {
               Advisers, not salespeople
             </h2>
             <p className="mt-4 text-brand-muted">
-              Every adviser is qualified to CeMAP standard or higher and FCA
-              authorised under the firm&apos;s permissions.
+              Every adviser is qualified to CeMAP standard or higher and
+              gives advice under TMG Direct Limited&apos;s regulatory
+              permissions.
             </p>
           </div>
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
