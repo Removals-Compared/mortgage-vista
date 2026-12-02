@@ -14,8 +14,8 @@ const reasons = [
   },
   {
     icon: BadgeCheck,
-    title: "FCA regulated",
-    body: "Every adviser is qualified to CeMAP standard or higher and authorised by the Financial Conduct Authority.",
+    title: "Qualified advisers",
+    body: "Every adviser is qualified to CeMAP standard or higher. The firm operates under TMG Direct Limited's regulatory permissions.",
   },
   {
     icon: Clock,

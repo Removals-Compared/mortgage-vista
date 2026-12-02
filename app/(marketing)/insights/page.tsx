@@ -8,7 +8,7 @@ import { CategoryFilter } from "./CategoryFilter";
 export const metadata = {
   title: "Insights | UK Mortgage Market News & Buyer Guides",
   description:
-    "Mortgage market commentary, buyer guides, remortgaging strategy, and self-employed lending insights, written by FCA-regulated UK advisers.",
+    "Mortgage market commentary, buyer guides, remortgaging strategy, and self-employed lending insights, written by qualified UK mortgage advisers.",
 };
 
 export default async function InsightsPage({

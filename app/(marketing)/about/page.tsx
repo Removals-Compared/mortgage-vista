@@ -6,7 +6,7 @@ import { siteConfig } from "@/config/site";
 export const metadata = {
   title: "About Us | UK Mortgage Brokers",
   description:
-    "Independent, FCA-regulated UK mortgage advisers. Meet the team and learn how we work.",
+    "Independent UK mortgage advisers. Meet the team and learn how we work.",
 };
 
 const values = [
@@ -155,8 +155,9 @@ export default function AboutPage() {
               Advisers, not salespeople
             </h2>
             <p className="mt-4 text-brand-muted">
-              Every adviser is qualified to CeMAP standard or higher and FCA
-              authorised under the firm&apos;s permissions.
+              Every adviser is qualified to CeMAP standard or higher and
+              gives advice under TMG Direct Limited&apos;s regulatory
+              permissions.
             </p>
           </div>
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -204,7 +205,7 @@ export default function AboutPage() {
 
           <div className="mt-10 grid gap-4 sm:grid-cols-3">
             {[
-              { label: "FCA authorised", note: "Appointed Representative of TMG Direct Ltd" },
+              { label: "Regulated advice", note: "Appointed Representative of TMG Direct Ltd" },
               { label: "FOS scheme", note: "Financial Ombudsman cover" },
               { label: "ICO registered", note: "Data protection" },
             ].map((b) => (

@@ -42,7 +42,7 @@ export function Hero() {
           <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-3">
             <TrustBadge
               icon={<ShieldCheck className="h-5 w-5 text-brand-gold" />}
-              label="FCA regulated"
+              label="Regulated advice"
               value="via TMG Direct Ltd"
             />
             <TrustBadge

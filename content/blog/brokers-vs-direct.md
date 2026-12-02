@@ -23,7 +23,7 @@ Brokers are paid by lenders, not by you, on the vast majority of cases. The proc
 Two implications:
 
 1. There's usually no fee from the broker to you for a standard residential case.
-2. The fee is set by lenders at broadly similar levels, so brokers aren't financially incentivised to push you toward one lender over another for commission reasons. (This is an FCA-regulated point. Brokers must recommend the most suitable product, not the highest-paying one.)
+2. The fee is set by lenders at broadly similar levels, so brokers aren't financially incentivised to push you toward one lender over another for commission reasons. (This is a regulated duty. Brokers must recommend the most suitable product, not the highest-paying one.)
 
 For complex cases like adverse credit, complicated income structures, very high loan amounts or expat applications, brokers often charge an additional fee, typically £300-£800, because the work involved is genuinely greater. A reputable broker discloses this upfront before you commit.
 
